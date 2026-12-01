@@ -1,0 +1,21 @@
+# Credentials & clasp auth (NEVER commit these!)
+.clasp.json
+**/.clasp.json
+.clasprc.json
+**/.clasprc.json
+.env
+.env.*
+credentials.json
+token.json
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Node / Build / Logs
+node_modules/
+npm-debug.log*
+*.log
